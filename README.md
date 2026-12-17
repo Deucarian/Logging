@@ -1,8 +1,8 @@
-# Deucarian Logging
+# KernKit Logging
 
 ## What this is
 
-`com.deucarian.logging` is a small, dependency-light wrapper around Unity's built-in `UnityEngine.Debug` logging. It gives Deucarian Unity packages a shared category logger, consistent formatting, configurable filtering, and a simple sink extension point.
+`com.deucarian.logging` is a small, dependency-light wrapper around Unity's built-in `UnityEngine.Debug` logging. It gives KernKits for Unity a shared category logger, consistent formatting, configurable filtering, and a simple sink extension point.
 
 It exists so package code can use one tiny logging API without bringing in a large logging framework. This package intentionally does not depend on `com.unity.logging`.
 
@@ -12,7 +12,7 @@ Logging Settings uses the shared Editor form in both Control Center and Project 
 
 ## When to use it
 
-Use Deucarian Logging when you want package diagnostics to feel consistent across the Deucarian ecosystem while still behaving like normal Unity logs.
+Use KernKit Logging when you want package diagnostics to feel consistent across the KernKits ecosystem while still behaving like normal Unity logs.
 
 - Consistent logging across packages.
 - Category-based diagnostics.
@@ -137,7 +137,7 @@ private static readonly DLog UiLog = DLog.For("UI");
 private static readonly DLog NetworkLog = DLog.For("Networking");
 ```
 
-Categories are intentionally strings, not enums. Deucarian packages and user projects should be able to add categories freely without modifying this package.
+Categories are intentionally strings, not enums. KernKits and user projects should be able to add categories freely without modifying this package.
 
 Recommended category hierarchy:
 
@@ -246,7 +246,7 @@ In Unity 2022.2 and newer, trivial logging wrapper methods are marked with `Unit
 
 ## Stack traces and hyperlinks
 
-Deucarian Logging uses Unity's native logging backend. The default console sink forwards entries through:
+KernKit Logging uses Unity's native logging backend. The default console sink forwards entries through:
 
 - `Debug.Log`
 - `Debug.LogWarning`
@@ -272,7 +272,7 @@ Where supported, trivial wrapper methods use `UnityEngine.HideInCallstack` behin
 - Timestamp and frame metadata are disabled by default to keep Unity console output compact.
 - The default prefix is `Deucarian`.
 
-In the Unity Editor, these values can be edited at **Project Settings > Deucarian > Logging**. The settings UI uses `com.deucarian.editor` for fixed Deucarian editor chrome while keeping logging runtime code independent. The v0 editor settings are stored in `EditorPrefs` and applied to runtime static settings while in the Editor.
+In the Unity Editor, these values can be edited at **Project Settings > Deucarian > Logging**. The settings UI uses `com.deucarian.editor` for fixed KernKits editor chrome while keeping logging runtime code independent. The v0 editor settings are stored in `EditorPrefs` and applied to runtime static settings while in the Editor.
 
 Logging settings and deliberate maintenance actions live under **Tools > Deucarian > Control Center... > Developer**:
 
@@ -280,7 +280,7 @@ Logging settings and deliberate maintenance actions live under **Tools > Deucari
 - **Reset Logging Settings**
 - **Test Log Messages**
 
-These menu entries are owned by `com.deucarian.logging`; the package does not require a central Deucarian tooling registry and does not add telemetry.
+These menu entries are owned by `com.deucarian.logging`; the package does not require a central KernKits tooling registry and does not add telemetry.
 
 ## Custom Sinks
 
@@ -359,7 +359,7 @@ The logging package itself remains local-only.
 
 ## Future ecosystem integration
 
-Logging is intended to be the local diagnostics layer for Deucarian packages:
+Logging is intended to be the local diagnostics layer for KernKits:
 
 - Object Loading can use scoped timing logs for asset bundle loads and downloads.
 - ApiHelper can log request durations and local request lifecycle events.
@@ -391,7 +391,7 @@ git diff --check
 ## Architecture / Contributor Notes
 
 - [AGENTS.md](AGENTS.md) contains repository-specific ownership and Codex guidance.
-- Deucarian architecture rules live in [Package Registry](https://github.com/Deucarian/Package-Registry/blob/develop/ARCHITECTURE.md).
+- KernKits architecture rules live in [Package Registry](https://github.com/Deucarian/Package-Registry/blob/develop/ARCHITECTURE.md).
 - Capability ownership is tracked in [CAPABILITY_OWNERSHIP.md](https://github.com/Deucarian/Package-Registry/blob/develop/CAPABILITY_OWNERSHIP.md).
 
 ## License
