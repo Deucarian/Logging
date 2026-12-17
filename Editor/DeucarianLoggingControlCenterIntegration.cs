@@ -14,7 +14,7 @@ namespace Deucarian.Logging.Editor
             DeucarianToolRegistry.Register(new DeucarianToolDescriptor(
                 DeucarianToolIds.LoggingSettings,
                 "Logging Settings",
-                "Configure local Deucarian logging filters and formatting.",
+                "Configure local logging filters and formatting.",
                 DeucarianControlCenterArea.Developer,
                 DeucarianLoggingMenu.OpenLoggingSettings,
                 PackageId,
