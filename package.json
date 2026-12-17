@@ -1,12 +1,12 @@
 {
   "name": "com.deucarian.logging",
-  "displayName": "Deucarian Logging",
+  "displayName": "KernKit Logging",
   "version": "1.0.8",
   "unity": "2021.3",
-  "description": "A small, dependency-light logging wrapper for Deucarian Unity packages.",
+  "description": "A small, dependency-light logging wrapper for KernKits.",
   "license": "MIT",
   "keywords": [
-    "deucarian",
+    "kernkit", "kernkits",
     "logging",
     "debug",
     "unity"
@@ -24,7 +24,7 @@
   "samples": [
     {
       "displayName": "Basic Logging Demo",
-      "description": "Shows how to create and use a Deucarian category logger.",
+      "description": "Shows how to create and use a category logger with KernKit Logging.",
       "path": "Samples~/Basic Logging Demo"
     }
   ]
