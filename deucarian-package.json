@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.logging",
-  "displayName": "Deucarian Logging",
+  "displayName": "KernKit Logging",
   "samplePolicy": "compiled-example",
   "ownedCapabilities": [
     "logging"
